@@ -1,0 +1,47 @@
+
+:root {
+    --colore-accento: rgb(255, 17, 0);
+    --colore-sfondo: rgb(67, 64, 64);
+    --colore-nero: #000000;
+    --colore-secondario: #6c757d;
+}
+
+body {
+    background-color: var(--colore-sfondo);
+}
+
+#root {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* placeholder bianco su sfondo scuro */
+.form-control::placeholder {
+    color: white;
+    opacity: 0.5;
+}
+
+.scritte_arancioni {
+    color: var(--colore-accento);
+}
+
+.bottone_login {
+    border: 2px solid var(--colore-accento);
+    background-color: transparent;
+    color: var(--colore-accento);
+}
+.bottone_login:hover {
+    background-color: var(--colore-accento);
+    color: white;
+}
+
+/* checkbox/radio rossi */
+.form-check-input:checked {
+    background-color: var(--colore-accento) !important;
+    border-color: var(--colore-accento) !important;
+}
+.form-check-input:focus {
+    border-color: var(--colore-accento) !important;
+    box-shadow: 0 0 0 0.25rem rgba(255, 17, 0, 0.25) !important;
+}

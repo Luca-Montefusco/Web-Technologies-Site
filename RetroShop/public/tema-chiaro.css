@@ -1,0 +1,620 @@
+/* TEMA CHIARO (Wii) — override del tema scuro, attivato con .tema-chiaro sul body
+   Palette: sfondi #D9D9D9/#F8F8F8, testo #000, accento #0096D6 (azzurro Wii) */
+
+
+/* --- SFONDI E COLORI BASE --- */
+
+body.tema-chiaro {
+    background-color: #D9D9D9 !important;
+    color: #000000 !important;
+    --colore-accento: #0096D6;
+}
+
+body.tema-chiaro .bg-black {
+    background-color: #F8F8F8 !important;
+}
+
+body.tema-chiaro .border-secondary {
+    border-color: #7A7A7A !important;
+}
+
+
+/* --- TESTO --- */
+
+body.tema-chiaro .text-white,
+body.tema-chiaro h2,
+body.tema-chiaro h3,
+body.tema-chiaro h4,
+body.tema-chiaro h5,
+body.tema-chiaro h6 {
+    color: #000000 !important;
+}
+
+body.tema-chiaro .text-secondary {
+    color: #7A7A7A !important;
+}
+
+body.tema-chiaro .form-control::placeholder {
+    color: #7A7A7A !important;
+    opacity: 0.8 !important;
+}
+
+
+/* --- ACCENTI: rosso → azzurro Wii --- */
+
+body.tema-chiaro .text-danger   { color: #0096D6 !important; }
+body.tema-chiaro .bg-danger     { background-color: #0096D6 !important; }
+body.tema-chiaro .border-danger { border-color: #0096D6 !important; }
+
+body.tema-chiaro .btn-danger {
+    background-color: #0096D6 !important;
+    border-color: #0096D6 !important;
+    color: #F8F8F8 !important;
+}
+
+body.tema-chiaro .btn-outline-danger {
+    background-color: transparent !important;
+    border-color: #0096D6 !important;
+    color: #0096D6 !important;
+}
+
+body.tema-chiaro .btn-check:checked + .btn-outline-danger,
+body.tema-chiaro .btn-outline-danger.active,
+body.tema-chiaro .btn-outline-danger:active {
+    background-color: #0096D6 !important;
+    border-color: #0096D6 !important;
+    color: #F8F8F8 !important;
+}
+
+body.tema-chiaro .btn-outline-danger:hover {
+    background-color: #84C9F0 !important;
+    border-color: #84C9F0 !important;
+    color: #F8F8F8 !important;
+}
+
+body.tema-chiaro .bottone_login {
+    border-color: #0096D6 !important;
+    color: #0096D6 !important;
+}
+body.tema-chiaro .bottone_login:hover {
+    background-color: #0096D6 !important;
+    color: #F8F8F8 !important;
+}
+
+/* icone senza bordo (chat, tema): nessun box colorato al hover */
+body.tema-chiaro .bottone_login.border-0:hover {
+    background-color: transparent !important;
+    color: inherit !important;
+}
+
+body.tema-chiaro .scritte_arancioni {
+    color: #0096D6 !important;
+}
+
+
+/* --- FORM --- */
+
+body.tema-chiaro .form-control:focus,
+body.tema-chiaro .form-select:focus,
+body.tema-chiaro .form-check-input:focus {
+    border-color: #84C9F0 !important;
+    box-shadow: 0 0 0 0.25rem rgba(132, 201, 240, 0.25) !important;
+}
+
+body.tema-chiaro .form-check-input:checked {
+    background-color: #0096D6 !important;
+    border-color: #0096D6 !important;
+}
+
+body.tema-chiaro .form-control,
+body.tema-chiaro .form-select {
+    color: #000000 !important;
+}
+
+body.tema-chiaro #formPubblicazione .form-select,
+body.tema-chiaro #formRegistrazione .form-select,
+body.tema-chiaro #formRegistrazione .form-control {
+    background-color: #F8F8F8 !important;
+    color: #000000 !important;
+    border-color: #7A7A7A !important;
+}
+
+body.tema-chiaro #formPubblicazione option,
+body.tema-chiaro #formRegistrazione option,
+body.tema-chiaro #modalFiltri option {
+    background-color: #F8F8F8 !important;
+    color: #000000 !important;
+}
+
+body.tema-chiaro #formRegistrazione .form-control:focus,
+body.tema-chiaro #formRegistrazione .form-select:focus,
+body.tema-chiaro #formPubblicazione .form-control:focus,
+body.tema-chiaro #formPubblicazione .form-select:focus {
+    border-color: #0096D6 !important;
+    box-shadow: 0 0 0 0.25rem rgba(0, 150, 214, 0.25) !important;
+    background-color: rgba(0, 150, 214, 0.03) !important;
+}
+
+body.tema-chiaro #formRegistrazione .form-check-input:checked {
+    background-color: #0096D6 !important;
+    border-color: #0096D6 !important;
+}
+
+body.tema-chiaro #modalFiltri .form-control,
+body.tema-chiaro #modalFiltri .form-select {
+    background-color: #F8F8F8 !important;
+    color: #000000 !important;
+    border-color: #7A7A7A !important;
+}
+
+body.tema-chiaro #modalFiltri .form-control:focus,
+body.tema-chiaro #modalFiltri .form-select:focus {
+    border-color: #0096D6 !important;
+    background-color: rgba(0, 150, 214, 0.03) !important;
+}
+
+body.tema-chiaro #modalFiltri .form-check-input:checked {
+    background-color: #0096D6 !important;
+    border-color: #0096D6 !important;
+}
+
+body.tema-chiaro #modalFiltri .form-check-input:focus {
+    border-color: #84C9F0 !important;
+    box-shadow: 0 0 0 0.25rem rgba(132, 201, 240, 0.25) !important;
+}
+
+body.tema-chiaro #badgeFiltri {
+    background-color: #F8F8F8 !important;
+    color: #0096D6 !important;
+    border-color: #0096D6 !important;
+}
+
+
+/* --- CARD ANNUNCIO --- */
+
+body.tema-chiaro .card-annuncio {
+    background-color: #F8F8F8 !important;
+    border-color: rgba(0, 0, 0, 0.12) !important;
+}
+
+body.tema-chiaro .card-annuncio:hover {
+    border-color: #0096D6 !important;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15) !important;
+}
+
+body.tema-chiaro .card-annuncio .card-title {
+    color: #000000 !important;
+}
+
+body.tema-chiaro .card-annuncio .text-secondary,
+body.tema-chiaro .card-annuncio p {
+    color: #7A7A7A !important;
+}
+
+
+/* --- BOTTONI SOVRAPPOSTI ALLE CARD --- */
+
+body.tema-chiaro .btn-salva,
+body.tema-chiaro .btn-elimina-card {
+    background-color: rgba(255, 255, 255, 0.85) !important;
+    border-color: rgba(0, 0, 0, 0.2) !important;
+    color: #000000 !important;
+}
+
+body.tema-chiaro .btn-salva:hover,
+body.tema-chiaro .btn-elimina-card:hover {
+    background-color: #0096D6 !important;
+    color: #F8F8F8 !important;
+}
+
+
+/* --- BARRA DI RICERCA --- */
+
+body.tema-chiaro .search_bar {
+    background-color: rgba(255, 255, 255, 0.6) !important;
+}
+
+
+/* --- BOX CATEGORIE HOME --- */
+
+body.tema-chiaro #box_fisse,
+body.tema-chiaro #box_portatili,
+body.tema-chiaro #box_accessori,
+body.tema-chiaro #box_giochi {
+    background-color: #C0C0C0 !important;
+    border-color: rgba(0, 150, 214, 0.3) !important;
+}
+
+body.tema-chiaro .titolo_box {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.6), 0 0 20px rgba(0, 150, 214, 0.5) !important;
+}
+
+body.tema-chiaro #box_fisse {
+    background-image:
+        linear-gradient(to right, rgba(220, 220, 220, 0.95) 10%, rgba(0, 150, 214, 0.3) 30%, rgba(0, 0, 0, 0) 60%),
+        url('Home_console.png') !important;
+}
+
+body.tema-chiaro #box_portatili {
+    background-image:
+        linear-gradient(to left, rgba(220, 220, 220, 0.95) 10%, rgba(0, 150, 214, 0.3) 30%, rgba(0, 0, 0, 0) 60%),
+        url('Portatili.png') !important;
+}
+
+body.tema-chiaro #box_accessori {
+    background-image:
+        linear-gradient(to right, rgba(220, 220, 220, 0.95) 10%, rgba(0, 150, 214, 0.3) 40%, rgba(0, 0, 0, 0) 70%),
+        url('controller.png') !important;
+}
+
+body.tema-chiaro #box_giochi {
+    background-image:
+        linear-gradient(to left, rgba(220, 220, 220, 0.95) 10%, rgba(0, 150, 214, 0.3) 30%, rgba(0, 0, 0, 0) 60%),
+        url('giochi_totali.png') !important;
+}
+
+/* Linea accent: blu al posto del rosso */
+body.tema-chiaro #box_fisse,
+body.tema-chiaro #box_accessori {
+    border-left: 3px solid rgba(0, 150, 214, 0.6) !important;
+}
+
+body.tema-chiaro #box_portatili,
+body.tema-chiaro #box_giochi {
+    border-right: 3px solid rgba(0, 150, 214, 0.6) !important;
+}
+
+/* Glow blu sull'hover */
+body.tema-chiaro .box_categoria:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25), 0 0 30px rgba(0, 150, 214, 0.3) !important;
+}
+
+/* Pill "Esplora" in tema chiaro: colori blu, testo scuro */
+body.tema-chiaro .scopri_di_piu {
+    background: rgba(0, 150, 214, 0.15);
+    border-color: rgba(0, 150, 214, 0.5);
+    color: #000 !important;
+}
+
+body.tema-chiaro .box_categoria:hover .scopri_di_piu {
+    background: rgba(0, 150, 214, 0.3);
+    border-color: rgba(0, 150, 214, 0.85);
+}
+
+@media (max-width: 768px) {
+    body.tema-chiaro .scopri_di_piu {
+        background: rgba(220, 220, 220, 0.75);
+        border-color: rgba(0, 150, 214, 0.6);
+    }
+}
+
+
+/* --- CREA / MODIFICA ANNUNCIO --- */
+
+body.tema-chiaro .box_citta_descrizione {
+    background-color: rgba(255, 255, 255, 0.7) !important;
+    color: #000000 !important;
+}
+
+body.tema-chiaro .box_citta_descrizione .text-white,
+body.tema-chiaro .box_citta_descrizione input,
+body.tema-chiaro .box_citta_descrizione textarea,
+body.tema-chiaro .box_citta_descrizione label {
+    color: #000000 !important;
+}
+
+body.tema-chiaro .input-group-text {
+    background-color: transparent !important;
+    color: #000000 !important;
+    border-color: #7A7A7A !important;
+}
+
+body.tema-chiaro .upload-area {
+    background-color: rgba(0, 150, 214, 0.04) !important;
+    border-color: #7A7A7A !important;
+}
+
+
+/* --- NAVBAR --- */
+
+/* icona hamburger: data-bs-theme="dark" la rende bianca, invisibile su sfondo chiaro */
+body.tema-chiaro .navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba%280%2C0%2C0%2C0.75%29' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e") !important;
+}
+
+body.tema-chiaro .navbar-toggler {
+    border-color: rgba(0, 0, 0, 0.3) !important;
+}
+
+body.tema-chiaro .dropdown-menu-dark {
+    background-color: rgba(240, 240, 240, 0.97) !important;
+    border-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .dropdown-menu-dark .dropdown-item {
+    color: #000000 !important;
+}
+
+body.tema-chiaro .dropdown-menu-dark .dropdown-item:hover,
+body.tema-chiaro .dropdown-menu-dark .dropdown-item:focus {
+    background-color: #0096D6 !important;
+    color: #F8F8F8 !important;
+}
+
+
+body.tema-chiaro .logo-navbar {
+    filter: brightness(0) drop-shadow(0 0 6px rgba(0, 150, 214, 0.4)) !important;
+}
+
+body.tema-chiaro .navbar-brand img {
+    filter: brightness(0) drop-shadow(0 0 6px rgba(0, 150, 214, 0.4)) !important;
+}
+
+
+/* --- FILTRI --- */
+
+body.tema-chiaro .mappa-mirino {
+    border-color: #0096D6 !important;
+    background-color: rgba(0, 150, 214, 0.15) !important;
+}
+
+body.tema-chiaro .range-slider-container {
+    background-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .slider-track {
+    background-color: #0096D6 !important;
+}
+
+body.tema-chiaro .double-slider::-webkit-slider-thumb {
+    background-color: #F8F8F8 !important;
+    border-color: #0096D6 !important;
+}
+
+body.tema-chiaro .double-slider::-moz-range-thumb {
+    background-color: #F8F8F8 !important;
+    border-color: #0096D6 !important;
+}
+
+
+/* --- MODAL GENERICO --- */
+
+body.tema-chiaro .modal-content {
+    background-color: #F8F8F8 !important;
+    border-color: #7A7A7A !important;
+    color: #000000 !important;
+}
+
+body.tema-chiaro .modal-header {
+    border-bottom-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .modal-header .modal-title {
+    color: #000000 !important;
+}
+
+body.tema-chiaro .btn-close-white {
+    filter: none !important;
+}
+
+body.tema-chiaro .dropdown-divider {
+    border-color: #BFBFBF !important;
+}
+
+body.tema-chiaro hr {
+    border-color: #BFBFBF !important;
+    opacity: 1 !important;
+}
+
+
+/* --- PROFILO --- */
+
+body.tema-chiaro .profilo-card {
+    background-color: #F8F8F8 !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+}
+
+body.tema-chiaro .profilo-panel {
+    background-color: #F0F0F0 !important;
+    border-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .profilo-sezione-header {
+    border-bottom-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .profilo-vuoto {
+    background-color: #E8E8E8 !important;
+    border-color: rgba(0, 0, 0, 0.15) !important;
+}
+
+body.tema-chiaro .profilo-avatar {
+    border-color: #0096D6 !important;
+}
+
+body.tema-chiaro .profilo-panel-label {
+    color: #555 !important;
+}
+
+body.tema-chiaro .profilo-header {
+    background-color: #F8F8F8 !important;
+    border-color: rgba(0, 0, 0, 0.1) !important;
+    color: #000000 !important;
+}
+
+body.tema-chiaro .stato-vuoto {
+    background-color: #EBEBEB !important;
+    border-color: rgba(0, 0, 0, 0.15) !important;
+}
+
+body.tema-chiaro .sezione-titolo {
+    border-bottom-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .avatar-wrapper img {
+    border-color: #0096D6 !important;
+}
+
+body.tema-chiaro .sidebar-profilo .list-group-item {
+    background-color: #F8F8F8 !important;
+    color: #000000 !important;
+    border-bottom-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .sidebar-profilo .list-group-item:hover {
+    background-color: rgba(0, 150, 214, 0.1) !important;
+    color: #0096D6 !important;
+}
+
+body.tema-chiaro .sidebar-profilo .list-group-item.active {
+    background-color: #0096D6 !important;
+    color: #F8F8F8 !important;
+    border-color: #0096D6 !important;
+}
+
+
+/* --- PAGINA ANNUNCIO --- */
+
+body.tema-chiaro .colore-titoli {
+    color: #0096D6 !important;
+}
+
+
+/* --- MODAL PAGAMENTO --- */
+
+body.tema-chiaro .carta-input {
+    background-color: #F8F8F8 !important;
+    color: #000000 !important;
+    border-color: #7A7A7A !important;
+}
+
+body.tema-chiaro .carta-input:focus {
+    background-color: rgba(0, 150, 214, 0.03) !important;
+    border-color: #0096D6 !important;
+    color: #000000 !important;
+    box-shadow: 0 0 0 0.2rem rgba(0, 150, 214, 0.2) !important;
+}
+
+body.tema-chiaro .carta-input::placeholder {
+    color: #7A7A7A !important;
+}
+
+body.tema-chiaro .pulsante_verde {
+    background-color: #2dbe5c !important;
+    border-color: #2dbe5c !important;
+}
+
+body.tema-chiaro .pulsante_verde:hover {
+    background-color: transparent !important;
+    color: #2dbe5c !important;
+}
+
+
+/* --- CHAT --- */
+
+body.tema-chiaro .chat-wrapper {
+    background: #E8E8E8 !important;
+}
+
+body.tema-chiaro .chat-sidebar {
+    background: #F8F8F8 !important;
+    border-right: 1px solid #BFBFBF !important;
+}
+
+body.tema-chiaro .chat-sidebar-header {
+    border-bottom-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .chat-search {
+    background: rgba(0, 0, 0, 0.04) !important;
+    border: 1px solid #BFBFBF !important;
+    color: #000 !important;
+}
+body.tema-chiaro .chat-search:focus {
+    border-color: #0096D6 !important;
+    box-shadow: 0 0 0 0.15rem rgba(0, 150, 214, 0.2) !important;
+    background: rgba(0, 150, 214, 0.04) !important;
+}
+body.tema-chiaro .chat-search::placeholder {
+    color: rgba(0, 0, 0, 0.35) !important;
+}
+
+body.tema-chiaro .chat-conv-item {
+    border-bottom: 1px solid #E0E0E0 !important;
+}
+body.tema-chiaro .chat-conv-item:hover {
+    background: rgba(0, 150, 214, 0.06) !important;
+}
+body.tema-chiaro .chat-conv-item.attiva {
+    background: rgba(0, 150, 214, 0.12) !important;
+}
+
+body.tema-chiaro .chat-avatar {
+    background: #DCDCDC !important;
+}
+
+body.tema-chiaro .chat-main {
+    background: #F0F0F0 !important;
+}
+
+body.tema-chiaro .chat-panel-header {
+    background: #F8F8F8 !important;
+    border-bottom-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .chat-messages::-webkit-scrollbar-thumb {
+    background: #C0C0C0 !important;
+}
+
+body.tema-chiaro .chat-bubble {
+    color: #000 !important;
+}
+body.tema-chiaro .chat-bubble.mia {
+    color: #fff !important;
+}
+body.tema-chiaro .chat-bubble.altrui {
+    background: rgba(0, 0, 0, 0.06) !important;
+    border: 1px solid #D0D0D0 !important;
+}
+
+body.tema-chiaro .chat-card-acquisto {
+    background: #F8F8F8 !important;
+}
+
+body.tema-chiaro .chat-card-acquisto-value {
+    color: #333333 !important;
+}
+
+body.tema-chiaro .rimborso-textarea {
+    background-color: #F8F8F8 !important;
+    color: #000000 !important;
+    border-color: #7A7A7A !important;
+}
+
+body.tema-chiaro .rimborso-textarea:focus {
+    background-color: rgba(0, 150, 214, 0.03) !important;
+    border-color: #0096D6 !important;
+    color: #000000 !important;
+    box-shadow: 0 0 0 0.2rem rgba(0, 150, 214, 0.2) !important;
+}
+
+body.tema-chiaro .rimborso-textarea::placeholder {
+    color: #7A7A7A !important;
+}
+
+body.tema-chiaro .chat-input-bar {
+    background: #F8F8F8 !important;
+    border-top-color: #BFBFBF !important;
+}
+
+body.tema-chiaro .chat-textarea {
+    background: rgba(0, 0, 0, 0.04) !important;
+    border: 1px solid #BFBFBF !important;
+    color: #000 !important;
+}
+body.tema-chiaro .chat-textarea:focus {
+    border-color: #0096D6 !important;
+}
+body.tema-chiaro .chat-textarea::placeholder {
+    color: rgba(0, 0, 0, 0.35) !important;
+}

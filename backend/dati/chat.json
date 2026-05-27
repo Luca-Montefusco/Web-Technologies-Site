@@ -1,0 +1,1043 @@
+{
+  "conversazioni": [
+    {
+      "id": "810a8626-91c2-4f3b-8b45-e2e2a5994a27",
+      "partecipanti": [
+        "Shreck",
+        "Rick_Roll"
+      ],
+      "idAnnuncio": "1",
+      "titoloAnnuncio": "GameBoy Advance SP",
+      "prezzoAnnuncio": 79.99,
+      "creatoIl": "2026-04-30T15:51:40.893Z"
+    },
+    {
+      "id": "c55eeae7-492f-4ead-816d-8e99a16b5cb2",
+      "partecipanti": [
+        "James_Metallica",
+        "Rick_Roll"
+      ],
+      "idAnnuncio": "3",
+      "titoloAnnuncio": "GameBoy Advance Sp ",
+      "prezzoAnnuncio": 80,
+      "creatoIl": "2026-05-01T09:19:10.564Z"
+    },
+    {
+      "id": "acaaebff-be33-4035-afba-fb36609a4ab4",
+      "partecipanti": [
+        "James_Metallica",
+        "Shreck"
+      ],
+      "idAnnuncio": "2",
+      "titoloAnnuncio": "PSP 3004",
+      "prezzoAnnuncio": 50,
+      "creatoIl": "2026-05-01T12:35:52.343Z"
+    },
+    {
+      "id": "268f9df5-6739-45b5-8ae8-eaa5bfdbb82a",
+      "partecipanti": [
+        "Shreck",
+        "James_Metallica"
+      ],
+      "idAnnuncio": "6",
+      "titoloAnnuncio": "Pokemon Platino ",
+      "prezzoAnnuncio": 80,
+      "creatoIl": "2026-05-01T12:36:43.066Z"
+    },
+    {
+      "id": "709d0128-a2db-492c-951b-7f0c7651fefd",
+      "partecipanti": [
+        "Zeb89",
+        "Shreck"
+      ],
+      "idAnnuncio": "2",
+      "titoloAnnuncio": "PSP 3004",
+      "prezzoAnnuncio": 50,
+      "creatoIl": "2026-05-04T08:10:38.120Z"
+    },
+    {
+      "id": "2fe6587c-6751-4cf6-9d01-b111bc829bfb",
+      "partecipanti": [
+        "Zeb89",
+        "Rick_Roll"
+      ],
+      "idAnnuncio": "3",
+      "titoloAnnuncio": "GameBoy Advance Sp ",
+      "prezzoAnnuncio": 80,
+      "creatoIl": "2026-05-04T18:28:40.921Z"
+    },
+    {
+      "id": "08adbcbb-7baa-4275-b730-347a1da555e6",
+      "partecipanti": [
+        "Rick_Roll",
+        "James_Metallica"
+      ],
+      "idAnnuncio": "5",
+      "titoloAnnuncio": "Pokemon Zaffiro (solo cartuccia)",
+      "prezzoAnnuncio": 25,
+      "creatoIl": "2026-05-05T18:48:37.114Z"
+    },
+    {
+      "id": "c40dc0ca-92e1-40e2-92ce-011e6cb9e634",
+      "partecipanti": [
+        "James_Metallica",
+        "Shreck"
+      ],
+      "idAnnuncio": "9",
+      "titoloAnnuncio": "Crash Bandicoot PS1",
+      "prezzoAnnuncio": 20,
+      "creatoIl": "2026-05-06T15:56:56.120Z"
+    },
+    {
+      "id": "e4cb5a20-4c91-4b35-801f-6bde551cdaf5",
+      "partecipanti": [
+        "James_Metallica",
+        "Shreck"
+      ],
+      "idAnnuncio": "10",
+      "titoloAnnuncio": "Crash Bandicoot PS1",
+      "prezzoAnnuncio": 1,
+      "creatoIl": "2026-05-06T16:02:20.202Z"
+    },
+    {
+      "id": "e54e3cb2-feb9-4079-998a-c5ab277dac47",
+      "partecipanti": [
+        "James_Metallica",
+        "Shreck"
+      ],
+      "idAnnuncio": "11",
+      "titoloAnnuncio": "Crash Bandicoot PS1",
+      "prezzoAnnuncio": 1,
+      "creatoIl": "2026-05-06T16:11:24.579Z"
+    },
+    {
+      "id": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "partecipanti": [
+        "James_Metallica",
+        "Shreck"
+      ],
+      "idAnnuncio": "12",
+      "titoloAnnuncio": "Cristinel",
+      "prezzoAnnuncio": 654,
+      "creatoIl": "2026-05-06T16:12:59.322Z"
+    },
+    {
+      "id": "624754ff-5c36-4537-a3b3-fd5060ed856c",
+      "partecipanti": [
+        "James_Metallica",
+        "Shreck"
+      ],
+      "idAnnuncio": "13",
+      "titoloAnnuncio": "Zeb",
+      "prezzoAnnuncio": 69,
+      "creatoIl": "2026-05-06T16:39:41.853Z"
+    },
+    {
+      "id": "47af7d67-6bc0-4f0b-94fe-b8abd5605db5",
+      "partecipanti": [
+        "James_Metallica",
+        "Shreck"
+      ],
+      "idAnnuncio": "14",
+      "titoloAnnuncio": "Blue",
+      "prezzoAnnuncio": 44.98,
+      "creatoIl": "2026-05-06T19:31:36.936Z"
+    },
+    {
+      "id": "afae1d64-f6a7-4be6-84f1-e5f26802a243",
+      "partecipanti": [
+        "TonyPitony",
+        "Alex_Rob"
+      ],
+      "idAnnuncio": "21",
+      "titoloAnnuncio": "Playstation 1",
+      "prezzoAnnuncio": 50,
+      "creatoIl": "2026-05-07T16:51:57.775Z"
+    },
+    {
+      "id": "6776a738-385b-4e62-b102-35d3083a0bd2",
+      "partecipanti": [
+        "Alex_Rob",
+        "TonyPitony"
+      ],
+      "idAnnuncio": "22",
+      "titoloAnnuncio": "Adventure Time + Jojo's Bizarre Adventure",
+      "prezzoAnnuncio": 16.79,
+      "creatoIl": "2026-05-07T16:59:32.297Z"
+    },
+    {
+      "id": "d9909ae1-6916-4493-8613-6e55f6b55c22",
+      "partecipanti": [
+        "Alex_Rob",
+        "LeonKennedy"
+      ],
+      "idAnnuncio": "34",
+      "titoloAnnuncio": "Controller PS5",
+      "prezzoAnnuncio": 50,
+      "creatoIl": "2026-05-11T19:06:45.942Z"
+    },
+    {
+      "id": "74aa095b-bd83-4d1b-a106-b8d7b7f122f9",
+      "partecipanti": [
+        "TonyPitony",
+        "LeonKennedy"
+      ],
+      "idAnnuncio": "31",
+      "titoloAnnuncio": "Xbox 360",
+      "prezzoAnnuncio": 20,
+      "creatoIl": "2026-05-12T07:46:24.305Z"
+    },
+    {
+      "id": "ae0f29e3-ff85-4579-b911-d2d06354b730",
+      "partecipanti": [
+        "TonyPitony",
+        "Alex_Rob"
+      ],
+      "idAnnuncio": "40",
+      "titoloAnnuncio": "Nintendo ds",
+      "prezzoAnnuncio": 20,
+      "creatoIl": "2026-05-15T20:06:05.017322+00:00"
+    },
+    {
+      "id": "65a396f2-b4cd-4fa1-befa-5642942f98dc",
+      "partecipanti": [
+        "TonyPitony",
+        "Alex_Rob"
+      ],
+      "idAnnuncio": "41",
+      "titoloAnnuncio": "rwef",
+      "prezzoAnnuncio": 222,
+      "creatoIl": "2026-05-15T20:13:03.471635+00:00"
+    },
+    {
+      "id": "53079c37-f4d1-442e-85d8-362f1125243a",
+      "partecipanti": [
+        "TonyPitony",
+        "Alex_Rob"
+      ],
+      "idAnnuncio": "42",
+      "titoloAnnuncio": "Test",
+      "prezzoAnnuncio": 44.44,
+      "creatoIl": "2026-05-15T20:14:48.382917+00:00"
+    },
+    {
+      "id": "82e0b129-9697-409d-b578-127823a39ffa",
+      "partecipanti": [
+        "Alex_Rob",
+        "Luchettino"
+      ],
+      "idAnnuncio": "18",
+      "titoloAnnuncio": "Nintendo Switch",
+      "prezzoAnnuncio": 95,
+      "creatoIl": "2026-05-15T21:34:32.852338+00:00"
+    },
+    {
+      "id": "4bf8f88c-98a8-42ff-80c0-ab189f9f9614",
+      "partecipanti": [
+        "prova",
+        "TonyPitony"
+      ],
+      "idAnnuncio": "44",
+      "titoloAnnuncio": "Nintendo DS",
+      "prezzoAnnuncio": 34,
+      "creatoIl": "2026-05-17T13:57:22.909840+00:00"
+    },
+    {
+      "id": "d229622a-21c1-4993-bfbc-a77c696ca713",
+      "partecipanti": [
+        "Alex_Rob",
+        "TonyPitony"
+      ],
+      "idAnnuncio": "45",
+      "titoloAnnuncio": "Nintendo DS",
+      "prezzoAnnuncio": 69,
+      "creatoIl": "2026-05-17T14:12:46.060033+00:00"
+    },
+    {
+      "id": "8462924b-5300-4e30-afe1-dcb515ec33ba",
+      "partecipanti": [
+        "Alex_Rob",
+        "Rick_Roll"
+      ],
+      "idAnnuncio": "3",
+      "titoloAnnuncio": "GameBoy Advance Sp ",
+      "prezzoAnnuncio": 80,
+      "creatoIl": "2026-05-20T12:50:21.489036+00:00"
+    }
+  ],
+  "messaggi": [
+    {
+      "id": "6c9e5744-c877-4f35-94b0-9a08c14f937c",
+      "conversazioneId": "810a8626-91c2-4f3b-8b45-e2e2a5994a27",
+      "mittente": "Shreck",
+      "testo": "Ciao è ancora disponibile?",
+      "ora": "2026-04-30T15:51:48.728Z",
+      "letto": true
+    },
+    {
+      "id": "ff7ef95b-8d45-4b2e-8b71-51ec7293d623",
+      "conversazioneId": "810a8626-91c2-4f3b-8b45-e2e2a5994a27",
+      "mittente": "Rick_Roll",
+      "testo": "Si",
+      "ora": "2026-04-30T16:02:58.662Z",
+      "letto": true
+    },
+    {
+      "id": "093ec590-c6e6-47ac-86ae-1c01442e792e",
+      "conversazioneId": "810a8626-91c2-4f3b-8b45-e2e2a5994a27",
+      "mittente": "Shreck",
+      "testo": "Il prezzo è trattabile?",
+      "ora": "2026-04-30T16:03:11.729Z",
+      "letto": true
+    },
+    {
+      "id": "484607a2-a1af-4e30-b58a-bce75c91ca70",
+      "conversazioneId": "810a8626-91c2-4f3b-8b45-e2e2a5994a27",
+      "mittente": "Rick_Roll",
+      "testo": "No",
+      "ora": "2026-04-30T16:03:34.804Z",
+      "letto": true
+    },
+    {
+      "id": "2e2035fc-f607-4b38-a557-a5751453424e",
+      "conversazioneId": "810a8626-91c2-4f3b-8b45-e2e2a5994a27",
+      "mittente": "Shreck",
+      "testo": "Dai, fammi uno sconticino",
+      "ora": "2026-04-30T20:50:00.222Z",
+      "letto": true
+    },
+    {
+      "id": "4e8132ce-18fa-47dd-b46e-f93508b5d0dc",
+      "conversazioneId": "810a8626-91c2-4f3b-8b45-e2e2a5994a27",
+      "mittente": "Rick_Roll",
+      "testo": "Assolutamente no",
+      "ora": "2026-04-30T20:50:06.946Z",
+      "letto": true
+    },
+    {
+      "id": "0f482ab0-b37e-4aed-8285-c85e447fb2cf",
+      "conversazioneId": "268f9df5-6739-45b5-8ae8-eaa5bfdbb82a",
+      "mittente": "Shreck",
+      "testo": "Grande James sono un tuo grande fan",
+      "ora": "2026-05-01T12:37:02.685Z",
+      "letto": true
+    },
+    {
+      "id": "208a43da-b328-4207-b72a-1b4623f0bab5",
+      "conversazioneId": "268f9df5-6739-45b5-8ae8-eaa5bfdbb82a",
+      "mittente": "James_Metallica",
+      "testo": "Gimme fuel, gimmw fire",
+      "ora": "2026-05-01T12:37:24.495Z",
+      "letto": true
+    },
+    {
+      "id": "dcf7f8ac-5a4e-437e-80ae-cdf921bcd53b",
+      "conversazioneId": "709d0128-a2db-492c-951b-7f0c7651fefd",
+      "mittente": "Zeb89",
+      "testo": "Ah Bello",
+      "ora": "2026-05-04T08:10:43.217Z",
+      "letto": true
+    },
+    {
+      "id": "d7ff90e7-904d-425e-935d-f84d913ecd48",
+      "conversazioneId": "709d0128-a2db-492c-951b-7f0c7651fefd",
+      "mittente": "Shreck",
+      "testo": "Dimme",
+      "ora": "2026-05-04T08:10:52.779Z",
+      "letto": true
+    },
+    {
+      "id": "34cf97c1-6428-4bc7-9bdc-3feb0a827654",
+      "conversazioneId": "709d0128-a2db-492c-951b-7f0c7651fefd",
+      "mittente": "Zeb89",
+      "testo": "Test",
+      "ora": "2026-05-04T18:21:26.729Z",
+      "letto": true
+    },
+    {
+      "id": "9414cd4a-ed2e-4281-9733-05909083e667",
+      "conversazioneId": "2fe6587c-6751-4cf6-9d01-b111bc829bfb",
+      "mittente": "Zeb89",
+      "testo": "Me lo regali?",
+      "ora": "2026-05-04T18:28:50.493Z",
+      "letto": true
+    },
+    {
+      "id": "d641acc9-f7ac-43ac-8932-2c19e6085318",
+      "conversazioneId": "2fe6587c-6751-4cf6-9d01-b111bc829bfb",
+      "mittente": "Rick_Roll",
+      "testo": "Manco per scherzo",
+      "ora": "2026-05-04T18:29:27.578Z",
+      "letto": true
+    },
+    {
+      "id": "8ceaa3a5-f190-4203-831d-bbaa89b003e7",
+      "conversazioneId": "08adbcbb-7baa-4275-b730-347a1da555e6",
+      "mittente": "James_Metallica",
+      "testo": "ciao",
+      "ora": "2026-05-05T18:50:34.355Z",
+      "letto": true
+    },
+    {
+      "id": "c9d13a88-6059-42f2-b3ad-35c7890bfb2f",
+      "conversazioneId": "08adbcbb-7baa-4275-b730-347a1da555e6",
+      "mittente": "Rick_Roll",
+      "testo": "Ciao",
+      "ora": "2026-05-05T18:53:09.864Z",
+      "letto": true
+    },
+    {
+      "id": "8448dfae-91ec-4086-8436-54d2b914b62d",
+      "conversazioneId": "08adbcbb-7baa-4275-b730-347a1da555e6",
+      "mittente": "Rick_Roll",
+      "testo": "Sono un grande fan",
+      "ora": "2026-05-05T18:53:16.170Z",
+      "letto": true
+    },
+    {
+      "id": "181a15ab-87a4-426b-a5a9-db1963f01221",
+      "conversazioneId": "08adbcbb-7baa-4275-b730-347a1da555e6",
+      "mittente": "Rick_Roll",
+      "testo": "Me lo regali?",
+      "ora": "2026-05-05T19:00:39.525Z",
+      "letto": true
+    },
+    {
+      "id": "41830580-542a-4cd1-9c9b-6fac16a1df4d",
+      "conversazioneId": "08adbcbb-7baa-4275-b730-347a1da555e6",
+      "mittente": "James_Metallica",
+      "testo": "No",
+      "ora": "2026-05-05T19:24:23.049Z",
+      "letto": true
+    },
+    {
+      "id": "5e059f65-9580-468d-b469-0b27814532c2",
+      "conversazioneId": "08adbcbb-7baa-4275-b730-347a1da555e6",
+      "mittente": "James_Metallica",
+      "testo": "Suca",
+      "ora": "2026-05-06T07:44:32.922Z",
+      "letto": true
+    },
+    {
+      "id": "c9beb8f9-2103-4673-99ac-5f9b9d830a31",
+      "conversazioneId": "e4cb5a20-4c91-4b35-801f-6bde551cdaf5",
+      "mittente": "sistema",
+      "testo": "Acquisto completato! James_Metallica ha acquistato \"Crash Bandicoot PS1\" per € 1.00",
+      "ora": "2026-05-06T16:02:20.208Z",
+      "letto": true,
+      "tipo": "sistema"
+    },
+    {
+      "id": "52b7c5e1-8839-4eea-8c6f-63c77eb9b996",
+      "conversazioneId": "e54e3cb2-feb9-4079-998a-c5ab277dac47",
+      "mittente": "sistema",
+      "testo": "Acquisto completato! James_Metallica ha acquistato \"Crash Bandicoot PS1\" per € 1.00",
+      "ora": "2026-05-06T16:11:24.586Z",
+      "letto": true,
+      "tipo": "sistema"
+    },
+    {
+      "id": "8c6ac36e-154d-48cf-9979-6a7cac2e092e",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "sistema",
+      "testo": "Acquisto completato! James_Metallica ha acquistato \"Cristinel\" per € 654.00",
+      "ora": "2026-05-06T16:12:59.328Z",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "James_Metallica",
+      "idAnnuncio": "12",
+      "rimborsato": true
+    },
+    {
+      "id": "3d5d3d78-95dd-4866-b18e-6da4e0e92f59",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "sistema",
+      "testo": "Rimborso completato! James_Metallica ha ricevuto il rimborso per \"Cristinel\".",
+      "ora": "2026-05-06T16:13:03.590Z",
+      "letto": true,
+      "tipo": "sistema"
+    },
+    {
+      "id": "258824dd-cad3-4f76-b56d-e667a63211a4",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "sistema",
+      "testo": "Acquisto completato! James_Metallica ha acquistato \"Cristinel\" per € 654.00",
+      "ora": "2026-05-06T16:20:19.226Z",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "James_Metallica",
+      "idAnnuncio": "12",
+      "rimborsato": true
+    },
+    {
+      "id": "e4f2d190-e454-4480-94c2-3f6e2b43446e",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "sistema",
+      "testo": "Il prodotto fa schifo",
+      "ora": "2026-05-06T16:20:51.431Z",
+      "letto": true,
+      "tipo": "rimborso",
+      "acquirente": "James_Metallica"
+    },
+    {
+      "id": "6cf22f7b-48ee-43c9-94b6-594e58a59361",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Cristinel",
+      "ora": "2026-05-06T16:26:06.228Z",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "James_Metallica",
+      "idAnnuncio": "12",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Cristinel",
+        "acquirente": "James_Metallica",
+        "venditore": "Shreck",
+        "prezzoArticolo": 654,
+        "prezzoSpedizione": 77
+      },
+      "rimborsato": true
+    },
+    {
+      "id": "4b8de9bb-1daa-4851-8a3e-3434e7320a87",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "sistema",
+      "testo": "ggggg",
+      "ora": "2026-05-06T16:26:27.887Z",
+      "letto": true,
+      "tipo": "rimborso",
+      "acquirente": "James_Metallica"
+    },
+    {
+      "id": "657b0aad-2790-4e5d-a6d2-2c59e1e1f9d2",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "Shreck",
+      "testo": "Ma ti vuoi decidere?",
+      "ora": "2026-05-06T16:27:37.374Z",
+      "letto": true
+    },
+    {
+      "id": "25bfe486-5c6a-41fc-8993-e5b5e6d616ca",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "Shreck",
+      "testo": "fsfsdf",
+      "ora": "2026-05-06T16:27:59.811Z",
+      "letto": true
+    },
+    {
+      "id": "0e50a176-6e69-4c64-bf5d-1bca14312311",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Cristinel",
+      "ora": "2026-05-06T16:30:26.445Z",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "James_Metallica",
+      "idAnnuncio": "12",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Cristinel",
+        "acquirente": "James_Metallica",
+        "venditore": "Shreck",
+        "prezzoArticolo": 654,
+        "prezzoSpedizione": 77
+      },
+      "rimborsato": true
+    },
+    {
+      "id": "435bd2bb-c895-4a15-8d80-44c680b2b514",
+      "conversazioneId": "624754ff-5c36-4537-a3b3-fd5060ed856c",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Zeb",
+      "ora": "2026-05-06T16:39:41.860Z",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "James_Metallica",
+      "idAnnuncio": "13",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Zeb",
+        "acquirente": "James_Metallica",
+        "venditore": "Shreck",
+        "prezzoArticolo": 69,
+        "prezzoSpedizione": 65
+      },
+      "consegnaConfermata": true
+    },
+    {
+      "id": "7f11e636-6c79-43fe-a39b-c1dea0558ba4",
+      "conversazioneId": "624754ff-5c36-4537-a3b3-fd5060ed856c",
+      "mittente": "sistema",
+      "testo": "James_Metallica ha confermato la ricezione dell'articolo",
+      "ora": "2026-05-06T16:39:57.313Z",
+      "letto": true,
+      "tipo": "consegna",
+      "acquirente": "James_Metallica"
+    },
+    {
+      "id": "134e6435-2bfa-4962-af76-5a3d6d1c09a5",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "sistema",
+      "testo": "Il prodotto fa schifo",
+      "ora": "2026-05-06T16:42:36.223Z",
+      "letto": true,
+      "tipo": "rimborso",
+      "acquirente": "James_Metallica"
+    },
+    {
+      "id": "6cc7cdfc-b3ca-404b-bd42-078611cc4daa",
+      "conversazioneId": "47af7d67-6bc0-4f0b-94fe-b8abd5605db5",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Blue",
+      "ora": "2026-05-06T19:31:36.944Z",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "James_Metallica",
+      "idAnnuncio": "14",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Blue",
+        "acquirente": "James_Metallica",
+        "venditore": "Shreck",
+        "prezzoArticolo": 44.98,
+        "prezzoSpedizione": 7
+      },
+      "consegnaConfermata": true
+    },
+    {
+      "id": "5e85dafb-7332-4d85-acd8-e8c8e8089c2c",
+      "conversazioneId": "47af7d67-6bc0-4f0b-94fe-b8abd5605db5",
+      "mittente": "sistema",
+      "testo": "James_Metallica ha confermato la ricezione dell'articolo",
+      "ora": "2026-05-06T19:32:07.499Z",
+      "letto": true,
+      "tipo": "consegna",
+      "acquirente": "James_Metallica"
+    },
+    {
+      "id": "7798a6ba-be26-447d-89c4-24dd2ae91de7",
+      "conversazioneId": "afae1d64-f6a7-4be6-84f1-e5f26802a243",
+      "mittente": "TonyPitony",
+      "testo": "Ho il cazzo grattacielo scoppia come Chardonnay",
+      "ora": "2026-05-07T16:52:26.300Z",
+      "letto": true
+    },
+    {
+      "id": "71043949-b5fe-4536-9f89-a865cc9a3258",
+      "conversazioneId": "6776a738-385b-4e62-b102-35d3083a0bd2",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Adventure Time + Jojo's Bizarre Adventure",
+      "ora": "2026-05-07T16:59:32.315Z",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "Alex_Rob",
+      "idAnnuncio": "22",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Adventure Time + Jojo's Bizarre Adventure",
+        "acquirente": "Alex_Rob",
+        "venditore": "TonyPitony",
+        "prezzoArticolo": 16.79,
+        "prezzoSpedizione": 4
+      },
+      "consegnaConfermata": true
+    },
+    {
+      "id": "865f8ec4-23c2-4b34-bcc8-270f3c8658cc",
+      "conversazioneId": "6776a738-385b-4e62-b102-35d3083a0bd2",
+      "mittente": "TonyPitony",
+      "testo": "Godo",
+      "ora": "2026-05-07T17:00:02.391Z",
+      "letto": true
+    },
+    {
+      "id": "8866034d-93f7-4ef5-bc94-dad29b54f2ce",
+      "conversazioneId": "6776a738-385b-4e62-b102-35d3083a0bd2",
+      "mittente": "sistema",
+      "testo": "Alex_Rob ha confermato la ricezione dell'articolo",
+      "ora": "2026-05-07T17:01:01.543Z",
+      "letto": true,
+      "tipo": "consegna",
+      "acquirente": "Alex_Rob"
+    },
+    {
+      "id": "9b13b3a5-c03f-4069-84f5-0bdb31c5ba55",
+      "conversazioneId": "afae1d64-f6a7-4be6-84f1-e5f26802a243",
+      "mittente": "Alex_Rob",
+      "testo": "Grande Tony",
+      "ora": "2026-05-07T18:25:06.261Z",
+      "letto": true
+    },
+    {
+      "id": "22848d89-b25f-4f97-9e7c-bff801040505",
+      "conversazioneId": "afae1d64-f6a7-4be6-84f1-e5f26802a243",
+      "mittente": "TonyPitony",
+      "testo": "Funziona?",
+      "ora": "2026-05-11T19:05:53.810Z",
+      "letto": true
+    },
+    {
+      "id": "a047797e-99c8-474d-8957-52b8e9b3a7e7",
+      "conversazioneId": "d9909ae1-6916-4493-8613-6e55f6b55c22",
+      "mittente": "Alex_Rob",
+      "testo": "Ciao",
+      "ora": "2026-05-12T18:26:37.609647+00:00",
+      "letto": true
+    },
+    {
+      "id": "d04fdbfe-f646-4916-abac-ae9e604ce208",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "James_Metallica",
+      "testo": "gdfgfdgdgfdfgdgdg",
+      "ora": "2026-05-13T15:07:47.828728+00:00",
+      "letto": false
+    },
+    {
+      "id": "33297720-65ef-4515-8f88-bc136695182b",
+      "conversazioneId": "37207b06-563a-4ce2-88aa-06e25990d114",
+      "mittente": "James_Metallica",
+      "testo": "ciao",
+      "ora": "2026-05-13T15:08:27.275554+00:00",
+      "letto": false
+    },
+    {
+      "id": "f22f4959-86cc-4ef9-a6cd-6c7d49e1c0a9",
+      "conversazioneId": "afae1d64-f6a7-4be6-84f1-e5f26802a243",
+      "mittente": "Alex_Rob",
+      "testo": "fsdsdf",
+      "ora": "2026-05-15T19:58:40.709617+00:00",
+      "letto": true
+    },
+    {
+      "id": "7a6cb95a-e351-4353-bf94-f09b8be79031",
+      "conversazioneId": "ae0f29e3-ff85-4579-b911-d2d06354b730",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Nintendo ds",
+      "ora": "2026-05-15T20:06:05.026227+00:00",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "TonyPitony",
+      "idAnnuncio": "40",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Nintendo ds",
+        "acquirente": "TonyPitony",
+        "venditore": "Alex_Rob",
+        "prezzoArticolo": 20,
+        "prezzoSpedizione": 10
+      },
+      "rimborsato": true
+    },
+    {
+      "id": "42311477-ee64-4170-bbbe-4b4fe6039d60",
+      "conversazioneId": "ae0f29e3-ff85-4579-b911-d2d06354b730",
+      "mittente": "sistema",
+      "testo": "uihiu",
+      "ora": "2026-05-15T20:09:17.126352+00:00",
+      "letto": true,
+      "tipo": "rimborso",
+      "acquirente": "TonyPitony"
+    },
+    {
+      "id": "865d331b-f8ae-415a-8132-32dc5bb621e1",
+      "conversazioneId": "ae0f29e3-ff85-4579-b911-d2d06354b730",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Nintendo ds",
+      "ora": "2026-05-15T20:10:47.493664+00:00",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "TonyPitony",
+      "idAnnuncio": "40",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Nintendo ds",
+        "acquirente": "TonyPitony",
+        "venditore": "Alex_Rob",
+        "prezzoArticolo": 20,
+        "prezzoSpedizione": 10
+      },
+      "rimborsato": true
+    },
+    {
+      "id": "d4420bee-f81f-40d2-8b16-636d0ebda245",
+      "conversazioneId": "ae0f29e3-ff85-4579-b911-d2d06354b730",
+      "mittente": "sistema",
+      "testo": "nnnn",
+      "ora": "2026-05-15T20:12:02.036631+00:00",
+      "letto": true,
+      "tipo": "rimborso",
+      "acquirente": "TonyPitony"
+    },
+    {
+      "id": "ae0740b7-b10a-454d-84f3-6ab104c80e06",
+      "conversazioneId": "65a396f2-b4cd-4fa1-befa-5642942f98dc",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: rwef",
+      "ora": "2026-05-15T20:13:03.479642+00:00",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "TonyPitony",
+      "idAnnuncio": "41",
+      "datiAcquisto": {
+        "nomeAnnuncio": "rwef",
+        "acquirente": "TonyPitony",
+        "venditore": "Alex_Rob",
+        "prezzoArticolo": 222,
+        "prezzoSpedizione": 343
+      },
+      "rimborsato": true
+    },
+    {
+      "id": "1521cbe6-0e97-4a09-a14e-ed7b96e27c2e",
+      "conversazioneId": "65a396f2-b4cd-4fa1-befa-5642942f98dc",
+      "mittente": "sistema",
+      "testo": "Fff",
+      "ora": "2026-05-15T20:13:07.985728+00:00",
+      "letto": true,
+      "tipo": "rimborso",
+      "acquirente": "TonyPitony"
+    },
+    {
+      "id": "70203e5b-d513-4531-908a-25b38bfd2ad5",
+      "conversazioneId": "53079c37-f4d1-442e-85d8-362f1125243a",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Test",
+      "ora": "2026-05-15T20:14:48.391345+00:00",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "TonyPitony",
+      "idAnnuncio": "42",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Test",
+        "acquirente": "TonyPitony",
+        "venditore": "Alex_Rob",
+        "prezzoArticolo": 44.44,
+        "prezzoSpedizione": 33
+      },
+      "rimborsato": true
+    },
+    {
+      "id": "cad3169e-4e43-4edd-a0d1-4884fbc6b06d",
+      "conversazioneId": "53079c37-f4d1-442e-85d8-362f1125243a",
+      "mittente": "TonyPitony",
+      "testo": "vsfds",
+      "ora": "2026-05-15T20:26:42.776064+00:00",
+      "letto": true
+    },
+    {
+      "id": "2070bfd2-1bc4-4ef8-b896-3def2d5c9642",
+      "conversazioneId": "53079c37-f4d1-442e-85d8-362f1125243a",
+      "mittente": "Alex_Rob",
+      "testo": "adas",
+      "ora": "2026-05-15T20:50:03.745382+00:00",
+      "letto": true
+    },
+    {
+      "id": "2f7658c1-14ca-49b0-ba83-a7cb27dd329e",
+      "conversazioneId": "53079c37-f4d1-442e-85d8-362f1125243a",
+      "mittente": "TonyPitony",
+      "testo": "fddfsa",
+      "ora": "2026-05-15T20:51:51.271150+00:00",
+      "letto": true
+    },
+    {
+      "id": "2e21ffb8-a0c2-4d2c-8fff-685ef2f0e9cc",
+      "conversazioneId": "53079c37-f4d1-442e-85d8-362f1125243a",
+      "mittente": "sistema",
+      "testo": "gisfoigss",
+      "ora": "2026-05-15T20:52:28.699454+00:00",
+      "letto": true,
+      "tipo": "rimborso",
+      "acquirente": "TonyPitony"
+    },
+    {
+      "id": "a3a18d60-594d-4a1d-b946-ac7e955273ae",
+      "conversazioneId": "53079c37-f4d1-442e-85d8-362f1125243a",
+      "mittente": "Alex_Rob",
+      "testo": "adsa",
+      "ora": "2026-05-15T21:06:24.652653+00:00",
+      "letto": true
+    },
+    {
+      "id": "441dc5e2-72a5-44af-b9f1-9760f89b9c0c",
+      "conversazioneId": "82e0b129-9697-409d-b578-127823a39ffa",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Nintendo Switch",
+      "ora": "2026-05-15T21:34:32.876790+00:00",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "Alex_Rob",
+      "idAnnuncio": "18",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Nintendo Switch",
+        "acquirente": "Alex_Rob",
+        "venditore": "Luchettino",
+        "prezzoArticolo": 95,
+        "prezzoSpedizione": 40
+      }
+    },
+    {
+      "id": "2eae6b09-08f2-410b-80bd-ccfd49f1d1a0",
+      "conversazioneId": "82e0b129-9697-409d-b578-127823a39ffa",
+      "mittente": "Alex_Rob",
+      "testo": "Prova",
+      "ora": "2026-05-15T21:40:38.578649+00:00",
+      "letto": false
+    },
+    {
+      "id": "67a60539-c834-49d6-9281-4841bc8c9a48",
+      "conversazioneId": "4bf8f88c-98a8-42ff-80c0-ab189f9f9614",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Nintendo DS",
+      "ora": "2026-05-17T13:57:22.913849+00:00",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "prova",
+      "idAnnuncio": "44",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Nintendo DS",
+        "acquirente": "prova",
+        "venditore": "TonyPitony",
+        "prezzoArticolo": 34,
+        "prezzoSpedizione": 3
+      },
+      "consegnaConfermata": true
+    },
+    {
+      "id": "8fea5ff1-74a2-45df-ae79-03e744b7d662",
+      "conversazioneId": "4bf8f88c-98a8-42ff-80c0-ab189f9f9614",
+      "mittente": "prova",
+      "testo": "fsdfsdf",
+      "ora": "2026-05-17T13:58:30.964560+00:00",
+      "letto": true
+    },
+    {
+      "id": "a87d0911-06ce-4f40-b95f-53e924dba2e4",
+      "conversazioneId": "4bf8f88c-98a8-42ff-80c0-ab189f9f9614",
+      "mittente": "TonyPitony",
+      "testo": "Ottimo DS, ci metto la coca dentro",
+      "ora": "2026-05-17T13:58:40.460331+00:00",
+      "letto": true
+    },
+    {
+      "id": "e12014bb-367a-42ca-8974-e023399b05f1",
+      "conversazioneId": "4bf8f88c-98a8-42ff-80c0-ab189f9f9614",
+      "mittente": "sistema",
+      "testo": "prova ha confermato la ricezione dell'articolo",
+      "ora": "2026-05-17T13:59:43.904535+00:00",
+      "letto": true,
+      "tipo": "consegna",
+      "acquirente": "prova"
+    },
+    {
+      "id": "aac69680-8f77-4c38-8c8c-bab18251d795",
+      "conversazioneId": "d229622a-21c1-4993-bfbc-a77c696ca713",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Nintendo DS",
+      "ora": "2026-05-17T14:12:46.066539+00:00",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "Alex_Rob",
+      "idAnnuncio": "45",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Nintendo DS",
+        "acquirente": "Alex_Rob",
+        "venditore": "TonyPitony",
+        "prezzoArticolo": 69,
+        "prezzoSpedizione": 8
+      },
+      "consegnaConfermata": true
+    },
+    {
+      "id": "944661d0-f4d3-4afb-9297-f9826ec5306a",
+      "conversazioneId": "d229622a-21c1-4993-bfbc-a77c696ca713",
+      "mittente": "Alex_Rob",
+      "testo": "fdsfs",
+      "ora": "2026-05-17T14:13:54.167754+00:00",
+      "letto": true
+    },
+    {
+      "id": "dd7405f4-aefe-4db0-b89d-96153de8d957",
+      "conversazioneId": "d229622a-21c1-4993-bfbc-a77c696ca713",
+      "mittente": "TonyPitony",
+      "testo": "Free Bossetti",
+      "ora": "2026-05-17T14:13:55.925806+00:00",
+      "letto": true
+    },
+    {
+      "id": "49e6b4d3-09f7-40b1-adf3-45cb80f03d4d",
+      "conversazioneId": "d229622a-21c1-4993-bfbc-a77c696ca713",
+      "mittente": "sistema",
+      "testo": "Alex_Rob ha confermato la ricezione dell'articolo",
+      "ora": "2026-05-17T14:14:53.328088+00:00",
+      "letto": true,
+      "tipo": "consegna",
+      "acquirente": "Alex_Rob"
+    },
+    {
+      "id": "000a55b5-32bf-44a8-b4bc-8b85fc5c2750",
+      "conversazioneId": "d9909ae1-6916-4493-8613-6e55f6b55c22",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: Controller PS5",
+      "ora": "2026-05-20T07:22:53.244500+00:00",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "Alex_Rob",
+      "idAnnuncio": "34",
+      "datiAcquisto": {
+        "nomeAnnuncio": "Controller PS5",
+        "acquirente": "Alex_Rob",
+        "venditore": "LeonKennedy",
+        "prezzoArticolo": 50,
+        "prezzoSpedizione": 5
+      },
+      "consegnaConfermata": true
+    },
+    {
+      "id": "85c598c3-44d4-4b40-b1d2-ed03cf64acc4",
+      "conversazioneId": "d9909ae1-6916-4493-8613-6e55f6b55c22",
+      "mittente": "LeonKennedy",
+      "testo": "Grazie dell'acquisto!",
+      "ora": "2026-05-20T07:25:04.708612+00:00",
+      "letto": true
+    },
+    {
+      "id": "675c10fb-b1da-4b7c-99da-9c78ae077485",
+      "conversazioneId": "d9909ae1-6916-4493-8613-6e55f6b55c22",
+      "mittente": "Alex_Rob",
+      "testo": "Aspetto la spedizione",
+      "ora": "2026-05-20T07:25:28.540530+00:00",
+      "letto": true
+    },
+    {
+      "id": "2005ad06-39a4-476b-b27c-ee2cc9fe699b",
+      "conversazioneId": "d9909ae1-6916-4493-8613-6e55f6b55c22",
+      "mittente": "sistema",
+      "testo": "Alex_Rob ha confermato la ricezione dell'articolo",
+      "ora": "2026-05-20T07:26:35.607639+00:00",
+      "letto": true,
+      "tipo": "consegna",
+      "acquirente": "Alex_Rob"
+    },
+    {
+      "id": "4a61e805-cb0f-4422-916d-029f41674a46",
+      "conversazioneId": "8462924b-5300-4e30-afe1-dcb515ec33ba",
+      "mittente": "sistema",
+      "testo": "Acquisto completato: GameBoy Advance Sp",
+      "ora": "2026-05-20T12:50:21.505178+00:00",
+      "letto": true,
+      "tipo": "sistema",
+      "acquirente": "Alex_Rob",
+      "idAnnuncio": "3",
+      "datiAcquisto": {
+        "nomeAnnuncio": "GameBoy Advance Sp ",
+        "acquirente": "Alex_Rob",
+        "venditore": "Rick_Roll",
+        "prezzoArticolo": 80,
+        "prezzoSpedizione": 0
+      }
+    },
+    {
+      "id": "25083687-62ba-46c0-a8e0-6d34c26d1de2",
+      "conversazioneId": "d229622a-21c1-4993-bfbc-a77c696ca713",
+      "mittente": "Alex_Rob",
+      "testo": "Prova",
+      "ora": "2026-05-22T09:03:50.517186+00:00",
+      "letto": false
+    }
+  ]
+}

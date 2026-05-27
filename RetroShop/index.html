@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <base href="/" />
+  <title>RetroShop</title>
+
+  <!-- CSS locali (serviti dalla root grazie a publicDir: '.') -->
+  <link rel="stylesheet" href="bootstrap.css" />
+  <link rel="stylesheet" href="base.css" />
+  <link rel="stylesheet" href="navbar.css" />
+  <link rel="stylesheet" href="componenti.css" />
+  <!-- Stili per pagina -->
+  <link rel="stylesheet" href="home.css" />
+  <link rel="stylesheet" href="mostra-annunci.css" />
+  <link rel="stylesheet" href="registrazione.css" />
+  <link rel="stylesheet" href="filtri.css" />
+  <link rel="stylesheet" href="pagina-annuncio.css" />
+  <link rel="stylesheet" href="crea-modifica-annuncio.css" />
+  <link rel="stylesheet" href="profilo.css" />
+  <link rel="stylesheet" href="chat.css" />
+  <link rel="stylesheet" href="tema-chiaro.css" />
+
+  <!-- icone bootstrap -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" />
+</head>
+<body>
+  <!-- Inseriamo il tema chiaro se selezionato -->
+  <script>
+    if (localStorage.getItem('temaSelezionato') === 'light') {
+      document.body.classList.add('tema-chiaro');
+    }
+  </script>
+
+  <div id="root"></div>
+
+  <!-- script bootstrap per animazioni -->
+  <script src="bootstrap.bundle.min.js"></script>
+
+  <script type="module" src="/src/main.jsx"></script>
+</body>
+</html>
